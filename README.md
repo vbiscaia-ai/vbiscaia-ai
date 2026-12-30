@@ -110,7 +110,7 @@ Solução analítica voltada à confiabilidade de ativos industriais e à identi
 
 ### ⚙️ Monitoramento de Alarmes Operacionais
 
-[![Repository](https://img.shields.io/badge/GitHub-Alarmes_Operacionais-181717?style=flat-square&logo=github)](https://github.com/vbiscaia-ai/Industrial-Alarm-Monitoring-Python)
+[![Repository][(https://img.shields.io/badge/GitHub-Alarmes_Operacionais-181717?style=flat-square&logo=github)](https://github.com/vbiscaia-ai/Industrial-Alarm-Monitoring-Python)](https://github.com/vbiscaia-ai/Alarmes_Operacionais)
 
 Análise de eventos operacionais para identificação de padrões de falhas, criticidade e oportunidades de melhoria.
 
