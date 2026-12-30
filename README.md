@@ -3,7 +3,7 @@
 
 ### Data Analytics | Business Intelligence | Data Engineering | Operational Intelligence
 
-Transformando dados em informações, informações em estratégias e estratégias em melhores decisões.
+**Transformando dados em informações, informações em estratégias e estratégias em melhores decisões.**
 
 ---
 
@@ -52,8 +52,9 @@ Tenho especial interesse em inteligência operacional, confiabilidade industrial
 | Data Engineering | Pipelines ETL, integração de fontes e arquitetura RAW → TRUSTED → GOLD |
 | Data Analytics | Análise exploratória, temporal, comparativa e identificação de padrões |
 | Data Quality | Deduplicação, auditoria, integridade e padronização de dados |
-| Excel | Tabelas dinâmicas, funções de busca e análise de dados |
+| Excel | Tabelas dinâmicas, PROCX, SOMASES e análise de dados |
 | Generative AI | RAG, engenharia de prompts e aplicações analíticas |
+| Cloud | Fundamentos de Azure e AWS |
 | Versionamento | Git, GitHub e documentação técnica |
 
 ---
@@ -69,7 +70,7 @@ Projeto de Engenharia de Dados e Business Intelligence aplicado à gestão de ce
 **Principais entregáveis:**
 
 - Pipeline ETL desenvolvido em Python.
-- Sete scripts demonstrativos.
+- Sete scripts demonstrativos de processamento e validação.
 - Três dashboards gerenciais em Tableau.
 - Análise de frequência e performance operacional.
 - Documentação técnica e governança de dados.
@@ -79,9 +80,9 @@ Projeto de Engenharia de Dados e Business Intelligence aplicado à gestão de ce
 - 16.545 check-ins analisados.
 - 4.235 aulas.
 - Friday Gap de -22,3%.
-- Crescimento observado de 11,59% na frequência média das quartas-feiras após uma intervenção na programação.
+- Crescimento observado de 11,59% na média de check-ins por quarta-feira após uma intervenção na programação.
 
-A análise de intervenção considera mudanças na grade e limitações de causalidade.
+A análise considera alterações na grade de horários e limitações de causalidade.
 
 **Stack:** Python | Pandas | Tableau | Excel | ETL
 
@@ -108,20 +109,27 @@ Solução analítica voltada à confiabilidade de ativos industriais e à identi
 
 ---
 
-### ⚙️ Monitoramento de Alarmes Operacionais
+### ⚙️ Alarmes Operacionais — Data Insights & BI
 
-[![Repository][(https://img.shields.io/badge/GitHub-Alarmes_Operacionais-181717?style=flat-square&logo=github)](https://github.com/vbiscaia-ai/Industrial-Alarm-Monitoring-Python)](https://github.com/vbiscaia-ai/Alarmes_Operacionais)
+[![Repository](https://img.shields.io/badge/GitHub-Alarmes_Operacionais-181717?style=flat-square&logo=github)](https://github.com/vbiscaia-ai/Alarmes_Operacionais)
 
-Análise de eventos operacionais para identificação de padrões de falhas, criticidade e oportunidades de melhoria.
+Projeto de Business Intelligence aplicado ao monitoramento de eventos industriais, identificação de padrões de falhas e desenvolvimento de planos de ação orientados a dados.
 
 **Principais competências:**
 
-- Análise de logs operacionais.
-- Tratamento e consolidação de eventos.
-- Identificação de padrões de criticidade.
-- Desenvolvimento de indicadores operacionais.
+- Tratamento e consolidação de eventos operacionais.
+- Análise de severidade e criticidade.
+- Identificação de picos operacionais.
+- Desenvolvimento de indicadores de monitoramento.
+- Planejamento de ações corretivas e governança.
 
-**Stack:** Python | Data Analytics
+**Principais resultados:**
+
+- 68,33% dos alarmes classificados como Offline.
+- 62,59% dos alarmes classificados com severidade High.
+- Identificação de oportunidades de melhoria operacional.
+
+**Stack:** Power BI | Power Query (M) | DAX | Excel | CSV
 
 ---
 
@@ -135,7 +143,7 @@ Projeto de inteligência comercial voltado à análise de performance, comportam
 
 - Análise de performance comercial.
 - Segmentação de clientes.
-- Indicadores de LTV.
+- Indicadores de Lifetime Value (LTV).
 - Análise de canais de venda.
 - Tableau LOD Expressions.
 
@@ -188,7 +196,7 @@ Aplicação de Inteligência Artificial Generativa voltada ao suporte à anális
 - **Bootcamp DIO × Bradesco — Inteligência Artificial Generativa**
   - Aplicações de GenAI, engenharia de prompts e soluções orientadas a dados.
 
-- **DIO × TOTVS — Engenharia de Dados**
+- **DIO × TOTVS**
   - Projetos de ETL e processamento de dados com Python.
 
 - **Licenciatura e Bacharelado em Educação Física**
